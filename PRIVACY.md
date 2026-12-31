@@ -68,7 +68,11 @@ To receive updates, your device’s name and registration date are stored. This 
 
 ## Other services
 
-When you read online, requests go straight to MangaDex. If you connect it, the number of chapters you read is sent to MyAnimeList. These services see your IP address. Our server uses the IP address briefly, only for the request limit. If you add your MangaDex API, the Client Secret stays encrypted on this device and never reaches our server. Your password is not kept.
+When you read online, requests go straight to MangaDex. If you connect it, the number of chapters you read is sent to MyAnimeList. These services see your IP address. Our server uses the IP address briefly, only for the request limit. If you add your MangaDex API, the Client Secret stays encrypted on this device. Our server can never read it. Your password is not kept.
+
+## Passing your links to your other device
+
+A device that is signed in to your account without MangaDex or MyAnimeList asks your other devices for these links. Our server receives a public key, the names of the missing links and whether the device is a phone or a tablet. If you allow it on your other device, your keys are encrypted there and only the asking device can open them. Our server cannot read them. The parcel is deleted once it is received, after 7 days at the latest. Do not allow it unless both devices show the same code.
 
 ## No ads, no tracking
 
