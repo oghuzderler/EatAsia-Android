@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>EatAsia、Android向けマンガ・ウェブトゥーンリーダー</title>
+<meta name="description" content="自分のファイルを開いたり、MangaDexの話を読んだりできます。ページは指の下で紙のようにしなってめくれ、読んでいた場所はいつも残ります。">
+<meta name="theme-color" content="#24101f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EatAsia、Android向けマンガ・ウェブトゥーンリーダー">
+<meta property="og:description" content="指先で感じる、マンガとウェブトゥーン。">
+<meta property="og:image" content="https://oghuzderler.github.io/EatAsia-Android/images/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://oghuzderler.github.io/EatAsia-Android/ja/">
+<link rel="alternate" hreflang="en" href="https://oghuzderler.github.io/EatAsia-Android/">
+<link rel="alternate" hreflang="de" href="https://oghuzderler.github.io/EatAsia-Android/de/">
+<link rel="alternate" hreflang="fr" href="https://oghuzderler.github.io/EatAsia-Android/fr/">
+<link rel="alternate" hreflang="es" href="https://oghuzderler.github.io/EatAsia-Android/es/">
+<link rel="alternate" hreflang="ru" href="https://oghuzderler.github.io/EatAsia-Android/ru/">
+<link rel="alternate" hreflang="zh" href="https://oghuzderler.github.io/EatAsia-Android/zh/">
+<link rel="alternate" hreflang="ko" href="https://oghuzderler.github.io/EatAsia-Android/ko/">
+<link rel="alternate" hreflang="ja" href="https://oghuzderler.github.io/EatAsia-Android/ja/">
+<link rel="alternate" hreflang="tr" href="https://oghuzderler.github.io/EatAsia-Android/tr/">
+<link rel="alternate" hreflang="x-default" href="https://oghuzderler.github.io/EatAsia-Android/">
+<style>:root{color-scheme:dark;--ground:#0b090d;--raised:#17131a;--ink:#f7f0f4;--soft:#c9bcc5;--pink:#ffb3c4;--deep:#e2185c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}a{color:var(--pink)}a:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2{line-height:1.12;letter-spacing:-.02em;margin:0;text-wrap:balance}h1{font-size:clamp(38px,6vw,68px);font-weight:800}h2{font-size:clamp(28px,3.6vw,42px);font-weight:750}
+:lang(zh) :is(h1,h2),:lang(ja) :is(h1,h2),:lang(ko) :is(h1,h2){letter-spacing:0;line-height:1.25}:lang(ko){word-break:keep-all}:lang(ja) :is(h1,h2){word-break:auto-phrase}:lang(ja) h1{font-size:clamp(33px,5.4vw,60px)}
+p{margin:0;color:var(--soft);max-width:58ch;text-wrap:pretty}
+.brand{display:flex;align-items:center;gap:12px;padding:24px 0;font-size:22px;font-weight:750;color:var(--ink);text-decoration:none}.brand img{width:44px}
+.hero{overflow:hidden;background:radial-gradient(120% 90% at 78% 30%,#5b1a3c 0,#24101f 45%,var(--ground) 80%)}
+.hero .in{padding:40px 0 0;display:grid;gap:22px;justify-items:start}.hero p{font-size:20px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn{display:inline-block;padding:15px 26px;border-radius:14px;background:var(--pink);color:#2b0d17;font-weight:700;text-decoration:none}.btn.quiet{background:#ffffff1c;color:var(--ink)}
+.need{font-size:15px}
+.stage{position:relative;width:100%;margin-top:34px;padding-bottom:64px}
+.tab,.phone{border:8px solid #060508;box-shadow:0 0 0 1.5px #4a4450,0 30px 70px #0009;background:#000}
+.tab{width:100%;border-radius:22px}.phone{border-radius:34px;width:min(290px,100%)}
+.stage .phone{position:absolute;right:4%;bottom:0;width:21%;border-width:6px;border-radius:min(3vw,28px)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,88px);align-items:center;padding:clamp(56px,8vw,104px) 0}
+.row div{display:grid;gap:16px}.row.wide{grid-template-columns:5fr 7fr}.row.wide.flip{grid-template-columns:7fr 5fr}.row.flip>div{order:2}.row .phone{justify-self:center}
+.band{background:var(--raised)}
+.trio{padding:clamp(56px,8vw,104px) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.trio article{display:grid;gap:14px;align-content:start;justify-items:start}.trio .phone{width:100%;max-width:300px;margin-bottom:14px}.trio h2{font-size:clamp(24px,2.4vw,30px)}
+.end{padding:clamp(56px,8vw,96px) 0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px)}.end section:first-child{grid-row:span 2}.end section{display:grid;gap:16px;align-content:start;justify-items:start}.end h2{font-size:clamp(24px,2.6vw,32px)}
+ol{margin:0;padding-left:1.3em;color:var(--soft);display:grid;gap:10px}ol::marker,li::marker{color:var(--pink);font-weight:700}
+footer{border-top:1px solid #2c2530;padding:32px 0 56px;font-size:15px;display:grid;gap:18px}footer p{max-width:80ch}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{padding:8px 0;color:var(--soft)}nav a[aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+@media(max-width:820px){.row,.row.wide,.row.wide.flip,.end{grid-template-columns:1fr}.row.flip>div{order:0}.trio{grid-template-columns:1fr;gap:64px}.trio .phone{max-width:270px}.stage .phone{width:27%;right:3%}.tab{border-width:5px;border-radius:14px}.stage .phone{border-width:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<a class="brand" href="https://oghuzderler.github.io/EatAsia-Android/ja/"><img src="../images/logo.svg" width="44" height="44" alt="">EatAsia</a>
+<div class="in">
+<h1>指先で感じる、マンガとウェブトゥーン。</h1>
+<p>自分のファイルを開いたり、MangaDexの話を読んだりできます。ページは指の下で紙のようにしなってめくれ、読んでいた場所はいつも残ります。</p>
+<div class="acts"><a class="btn" href="https://github.com/oghuzderler/EatAsia-Android/releases/download/v0.38.0/EatAsia-0.38.0-beta38.apk">Android版をダウンロード</a><a class="btn quiet" href="https://github.com/oghuzderler/EatAsia-Android/releases/latest">新機能</a></div>
+<p class="need">EatAsia 0.38.0. 無料、広告なし。Android 7.0以降、64ビットARM。</p>
+<div class="stage"><img class="tab" src="../images/tablet-home.webp" width="1600" height="1000" alt="EatAsia" fetchpriority="high"><img class="phone" src="../images/phone-light.webp" width="640" height="1385" alt=""></div>
+</div></div></header>
+<main>
+<div class="wrap row wide"><div><h2>指先に紙の手ざわり</h2><p>ページの角をつまむと、手の動きについてきます。1ページでも見開きでも右から左へ。ウェブトゥーンは1本につなげてスクロールできます。</p></div><img class="tab" src="../images/tablet-turn.webp" width="1600" height="1000" alt="" loading="lazy"></div>
+<div class="band"><div class="wrap row wide flip"><div><h2>すべての形式をひとつの本棚に</h2><p>CBZ、ZIP、CBR、RAR、CB7、7Z、EPUB、PDF。ファイルは端末に残り、アカウントも接続もなしで開けます。</p></div><img class="tab" src="../images/tablet-library.webp" width="1600" height="1000" alt="" loading="lazy"></div></div>
+<div class="wrap row wide"><div><h2>次の作品を見つける</h2><p>MangaDexで作品を探してフォローし、週の計画で新しい話を確認。今夜読む作品をアプリにまかせることもできます。</p></div><img class="tab" src="../images/tablet-discover.webp" width="1600" height="1000" alt="" loading="lazy"></div>
+<div class="band"><div class="wrap trio">
+<article><img class="phone" src="../images/phone-shelf.webp" width="640" height="1385" alt="" loading="lazy"><h2>自分で埋めた本棚</h2><p>読み終えた作品が並びます。長い作品ほど厚く、それぞれに日付、日数、評価のカードがあります。</p></article>
+<article><img class="phone" src="../images/phone-together.webp" width="640" height="1385" alt="" loading="lazy"><h2>友だちと読む</h2><p>作品を選び、週の目標を決めて、だれがどこまで読んだかを見られます。ページに残したリアクションは、友だちがそこまで読むと見えます。</p></article>
+<article><img class="phone" src="../images/phone-season.webp" width="640" height="1385" alt="" loading="lazy"><h2>育つおにぎり</h2><p>1話読むごとに大きくなり、いちばん好きなジャンルに合わせて着替えます。桜、灯籠、雪は季節で変わります。</p></article>
+</div></div>
+<div class="wrap end">
+<section><h2>3ステップでインストール</h2><ol><li>Android端末にAPKをダウンロードします。</li><li>ファイルを開きます。確認が出たら、ブラウザからのアプリのインストールを許可します。</li><li>EatAsiaを起動して作品を選ぶか、自分のファイルを追加します。</li></ol></section>
+<section><h2>友だちに招待されましたか？</h2><p>先にアプリをインストールしてください。招待リンクをもう一度開くと、友だちのプロフィールが表示されます。</p></section>
+<section><h2>最初からプライベート</h2><p>広告も、解析も、追跡もありません。共有機能はすべてオフで始まり、だれに見せるかは自分で決められます。</p><a href="https://github.com/oghuzderler/EatAsia-Android/blob/main/PRIVACY.md">プライバシーのページを読む</a></section>
+</div>
+</main>
+<footer class="wrap">
+<nav aria-label="EatAsia"><a href="https://github.com/oghuzderler/EatAsia-Android/blob/main/PRIVACY.md">プライバシー</a><a href="https://github.com/oghuzderler/EatAsia-Android/blob/main/TERMS.md">利用規約</a><a href="https://github.com/oghuzderler/EatAsia-Android/releases">すべてのバージョン</a><a href="https://github.com/oghuzderler/EatAsia-Android/blob/main/THIRD_PARTY.md">オープンソースライセンス</a></nav>
+<nav aria-label="言語"><a lang="en" hreflang="en" href="../">English</a><a lang="de" hreflang="de" href="../de/">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/">Français</a><a lang="es" hreflang="es" href="../es/">Español</a><a lang="ru" hreflang="ru" href="../ru/">Русский</a><a lang="zh" hreflang="zh" href="../zh/">中文</a><a lang="ko" hreflang="ko" href="../ko/">한국어</a><a lang="ja" hreflang="ja" href="../ja/" aria-current="page">日本語</a><a lang="tr" hreflang="tr" href="../tr/">Türkçe</a></nav>
+<p>EatAsiaはMangaDexおよびMyAnimeListとは無関係です。オンラインの話はMangaDexから提供され、権利は権利者と翻訳グループにあります。画像の作品と表紙は架空のものです。</p>
+</footer>
+</body>
+</html>

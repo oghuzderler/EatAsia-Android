@@ -13,6 +13,8 @@ EatAsia is a free manga and webtoon reader for Android tablets and phones. Open 
 
 No ads. No analytics. Your own files need neither an account nor an internet connection.
 
+More pictures and a one-tap download: **[oghuzderler.github.io/EatAsia-Android](https://oghuzderler.github.io/EatAsia-Android/)**
+
 <p align="center">
   <img src="images/tablet-turn.png" alt="A manga page being turned by hand" width="100%">
 </p>
@@ -35,10 +37,15 @@ No ads. No analytics. Your own files need neither an account nor an internet con
 - Notifications for new chapters
 - Downloads for reading offline
 - Progress sent to MyAnimeList, if you connect it
+- A weekly plan, a pick for tonight, and a reminder of the last pages after a long break
+- Lists brought over from MyAnimeList, AniList or Mihon
 
 **You and your friends**
 - Statistics, reading goals and a yearly recap
 - Badges you earn as you read
+- A shelf of the series you finished, and an onigiri on the home page that grows with you
+- Reading together: a weekly goal, reactions on pages, a taste match
+- Open lists and questions like “I loved this, what is similar?”
 - Profiles, friends, shared lists, recommendations and chapter comments, all optional and off until you turn sharing on
 
 **Made to look right**

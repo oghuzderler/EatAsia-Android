@@ -16,11 +16,11 @@ The e-mail address must be your own. Do not share your password and do not imper
 
 ## Community rules
 
-Insults, harassment, threats, hate speech, spam, obscene or illegal content and other people’s personal information are forbidden. These rules apply to your name, pictures, lists, recommendations and comments. Mark comments that contain spoilers.
+Insults, harassment, threats, hate speech, spam, obscene or illegal content and other people’s personal information are forbidden. These rules apply to your name, pictures, lists, recommendations, questions, answers and comments. Mark comments that contain spoilers.
 
 ## If the rules are broken
 
-You can report readers and comments, and block readers. Comments that break the rules may be deleted and profiles may be hidden. If you think this was a mistake, write to us through feedback in Settings.
+You can report readers, comments, open lists and questions, and block readers. Content that breaks the rules may be hidden or deleted, and profiles may be hidden. If you think this was a mistake, write to us through feedback in Settings.
 
 ## What you share
 
