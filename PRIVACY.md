@@ -1,0 +1,67 @@
+# Privacy
+
+This is the same text the app shows under **Settings → Privacy**, where it is available in nine languages. Last updated: December 31, 2026.
+
+## Only on this device
+
+Your books stay on this device. Your reading history stays here too unless you turn on syncing or sharing. Until you share your profile, your statistics and award badges also stay on this device. Your MyAnimeList access key is stored encrypted on the device. Your scores and notes stay on this device and are not sent to MyAnimeList.
+
+## If you open an account
+
+Your email address, username, app settings and any VIP or DEV badge are kept on our account server at Cloudflare. Sign-in, email confirmation and password reset use Google Firebase; Google processes your email and password. Your profile picture, banner, color and chosen badges are kept in your account for your other devices. Other readers cannot see them until you share your profile. The language of the app is passed to Google so that e-mails arrive in that language.
+
+## If you sync your reading history
+
+Syncing starts turned off. If you turn it on, the names of the series you read, chapters, the pages you stopped at, your reading times and a trace of deleted history entries are kept on our account server; other readers cannot see them. Turning it off or deleting your account deletes the copy on the server. It can remain in Cloudflare’s recovery records for up to 7 more days.
+
+## If you share your profile
+
+Sharing starts turned off. If you turn it on, everyone who is signed in can find you by username and see your picture, banner, badges and total reading numbers. Your email and the names of the series you read are not shown. When you turn it off, your profile is deleted from the server.
+
+## If you share what you read
+
+This is a separate switch from profile sharing and starts turned off. If you turn it on, the ID, title, chapter number and day of the last 5 MangaDex series you finish chapters of from then on are kept on our account server; only friends you accepted can see them. Adult series and files on your device are not sent. Entries are deleted after 30 days. Turning off this switch or profile sharing deletes them all at once.
+
+## Friends and following
+
+The readers you follow, your friends, your requests and when you last opened notifications are kept on our account server. The other person sees your name, picture and request; everyone who opens your profile only sees the numbers. When you turn sharing off you disappear from the lists, and the records stay until you delete your account.
+
+## If you share a list
+
+Every list starts as “Only me”. If you choose “My friends”, the list name and its titles are kept on our account server; only your friends can see and copy them. Adult titles are not sent. When you stop sharing the list or your profile, the copy on the server is deleted. Copies your friends made stay.
+
+## Manga recommendations
+
+The name of the manga you recommend and your message are kept on our account server and shown only to that friend. Recommendations are deleted after 90 days, or at once when the friendship ends or either account is deleted.
+
+## If you write comments
+
+Your comment is kept on our account server. Everyone who is signed in sees your comment, your name, your picture and which chapter you wrote about. You can delete your comment at any time. Turning off sharing hides your comments, deleting your account deletes them all. When you open the comments of a chapter, its MangaDex ID is sent to our server but not stored. Readers you mute are kept only on this device.
+
+## Reporting and blocking
+
+When you report a reader or a comment, our account server keeps who reported it and when. Only the developer can see this. The list of readers you blocked is kept there too and is deleted when you unblock them. The other person is not told. Deleting your account deletes all of it.
+
+## Announcements
+
+When the app opens, it asks our server for announcements and parts that are closed for now. The request does not contain your account.
+
+## Error reports and feedback
+
+Error reports are sent only if you agree. They hold the type of error, its place in the code and the app version, but not your account, what you read or your file names. An error that does not return for 90 days is deleted. You can withdraw your consent in Settings. Your feedback, its answer and the app version are kept with your account on our server. Only the developer reads them. You can delete them at any time, and they are deleted after one year.
+
+## Updates
+
+To receive updates, your device’s name and registration date are stored. This record is not tied to your account and stays when you delete the account.
+
+## Other services
+
+When you read online, requests go straight to MangaDex. If you connect it, the number of chapters you read is sent to MyAnimeList. These services see your IP address. Our server uses the IP address briefly, only for the request limit. If you add your MangaDex API, the Client Secret stays encrypted on this device and never reaches our server. Your password is not kept.
+
+## No ads, no tracking
+
+The app has no ads, analytics or tracking tools.
+
+## Deletion
+
+With “Delete account” on the account page you can delete your account, settings and server badges for good. The books on your device stay.
