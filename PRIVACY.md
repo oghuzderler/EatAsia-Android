@@ -4,7 +4,7 @@ This is the same text the app shows under **Settings → Privacy**, where it is 
 
 ## Only on this device
 
-Your books stay on this device. Your reading history stays here too unless you turn on syncing or sharing. Until you share your profile, your statistics and award badges also stay on this device. Your MyAnimeList access key is stored encrypted on the device. Your scores stay on this device unless you open your shelf to friends. Your notes always stay on this device. Neither is sent to MyAnimeList.
+Your books stay on this device. Your reading history stays here too unless you turn on syncing or sharing. Until you share your profile, your statistics and award badges also stay on this device. Your MyAnimeList access key is stored encrypted on the device. Your scores stay on this device unless you open your shelf to friends. Your notes always stay on this device. Neither is sent to MyAnimeList. If you turn on the app lock, Android checks your fingerprint, face or screen lock code. EatAsia only learns whether it matched, and what you locked is kept on this device.
 
 ## If you open an account
 
